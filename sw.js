@@ -79,10 +79,10 @@ define(['./workbox-b6f36ad0'], (function (workbox) { 'use strict';
    */
   workbox.precacheAndRoute([{
     "url": "404.html",
-    "revision": "36f8bdee7fc42a2905106e1a8b211065"
+    "revision": "8cd13a0d49e04f5ed543d6912a9022f5"
   }, {
     "url": "about/index.html",
-    "revision": "02c275d3a095b7bf21f4ef48ac69d26d"
+    "revision": "d40f4f250a0931514d8f61955306eef2"
   }, {
     "url": "apple-splash-landscape-dark-2048x1536.png",
     "revision": "5d73e65fc9b9f50cacbd5e1eb32a7057"
@@ -114,10 +114,10 @@ define(['./workbox-b6f36ad0'], (function (workbox) { 'use strict';
     "url": "assets/book_chapter1_index.md.ByaFDj0Q.lean.js",
     "revision": null
   }, {
-    "url": "assets/book_chapter2_index.md.-9ZiCbIn.js",
+    "url": "assets/book_chapter2_index.md.tqder9qH.js",
     "revision": null
   }, {
-    "url": "assets/book_chapter2_index.md.-9ZiCbIn.lean.js",
+    "url": "assets/book_chapter2_index.md.tqder9qH.lean.js",
     "revision": null
   }, {
     "url": "assets/book_chapter3_index.md.C1p6IdDQ.js",
@@ -126,10 +126,10 @@ define(['./workbox-b6f36ad0'], (function (workbox) { 'use strict';
     "url": "assets/book_chapter3_index.md.C1p6IdDQ.lean.js",
     "revision": null
   }, {
-    "url": "assets/book_chapter4_index.md.BUYwRbOq.js",
+    "url": "assets/book_chapter4_index.md.SjbUeiX3.js",
     "revision": null
   }, {
-    "url": "assets/book_chapter4_index.md.BUYwRbOq.lean.js",
+    "url": "assets/book_chapter4_index.md.SjbUeiX3.lean.js",
     "revision": null
   }, {
     "url": "assets/book_chapter5_index.md.fgL-fD-B.js",
@@ -183,10 +183,10 @@ define(['./workbox-b6f36ad0'], (function (workbox) { 'use strict';
     "url": "assets/faq_index.md.C-GxDcGG.lean.js",
     "revision": null
   }, {
-    "url": "assets/fzlc_index.md.HuWJX314.js",
+    "url": "assets/fzlc_index.md.BZ1VFD9s.js",
     "revision": null
   }, {
-    "url": "assets/fzlc_index.md.HuWJX314.lean.js",
+    "url": "assets/fzlc_index.md.BZ1VFD9s.lean.js",
     "revision": null
   }, {
     "url": "assets/gdfw_index.md.DrYkAidP.js",
@@ -720,10 +720,10 @@ define(['./workbox-b6f36ad0'], (function (workbox) { 'use strict';
     "url": "assets/sbx_index.md.q9_rOI3x.lean.js",
     "revision": null
   }, {
-    "url": "assets/sbxh_index.md.l35PLncL.js",
+    "url": "assets/sbxh_index.md.CmbY1l74.js",
     "revision": null
   }, {
-    "url": "assets/sbxh_index.md.l35PLncL.lean.js",
+    "url": "assets/sbxh_index.md.CmbY1l74.lean.js",
     "revision": null
   }, {
     "url": "assets/sbxm_index.md.Dt-MbX_G.js",
@@ -760,37 +760,37 @@ define(['./workbox-b6f36ad0'], (function (workbox) { 'use strict';
     "revision": null
   }, {
     "url": "book/chapter1/index.html",
-    "revision": "5c9397f9bdc23b7924bf60b8dc595dec"
+    "revision": "37d82df345778bc2efe9b031e627ed34"
   }, {
     "url": "book/chapter2/index.html",
-    "revision": "b0665b2fa134a24bda12be77fd99db80"
+    "revision": "607d17bf35dcae6b4850e65013e443fb"
   }, {
     "url": "book/chapter3/index.html",
-    "revision": "10c20cf20bc0034f1799d62145e6a548"
+    "revision": "e802c394cf47a873f316debe13ca6beb"
   }, {
     "url": "book/chapter4/index.html",
-    "revision": "e2633d25faed3270f6e918ee8bc6d2e0"
+    "revision": "a46a7dd10ded38f0df94675f089e825d"
   }, {
     "url": "book/chapter5/index.html",
-    "revision": "8544555313ed6148d6a645ef0ab7f83d"
+    "revision": "e60728867f488ae7f06705ffb0f21a4e"
   }, {
     "url": "book/chapter6/index.html",
-    "revision": "e4ed57ad882a80ce898bbdd796d49f8f"
+    "revision": "7ba795d4292943f0de31b5c4a9f77c63"
   }, {
     "url": "book/index.html",
-    "revision": "7660f9f5539aede19bef39e546c398de"
+    "revision": "1ff3f38bf535cb8cb2bc628ada6f0444"
   }, {
     "url": "faq/index.html",
-    "revision": "d2eac795877eea65ac11260d35a38242"
+    "revision": "a32f49041de372c69de721bffcf00181"
   }, {
     "url": "favicon.ico",
     "revision": "98cfef6ff7f1782f86ea2d7202d37c15"
   }, {
     "url": "fzlc/index.html",
-    "revision": "6683019e4b2f837db4dc82e6cf6dde5a"
+    "revision": "117ec9c48f00a59137493cdf4dde8917"
   }, {
     "url": "gdfw/index.html",
-    "revision": "2f1cff86b4109644f4ff3a0328e90adb"
+    "revision": "03574d782e85d8053816ebe4148932fe"
   }, {
     "url": "images/35034d008c2efcf5500db21b7c7a25c7.webp",
     "revision": "35034d008c2efcf5500db21b7c7a25c7"
@@ -3664,7 +3664,7 @@ define(['./workbox-b6f36ad0'], (function (workbox) { 'use strict';
     "revision": "0a2805dfd2a03f0d61bfc3b9f67cbbee"
   }, {
     "url": "index.html",
-    "revision": "a387d844751e1760d55f8a8e7c17dcc5"
+    "revision": "f7807b4838e0b8ca2104379c9a3f7dd2"
   }, {
     "url": "logo.svg",
     "revision": "334600e067de0ba7d03f1aa03c0050a4"
@@ -3673,184 +3673,184 @@ define(['./workbox-b6f36ad0'], (function (workbox) { 'use strict';
     "revision": "f30dae89dae9a82858b9cf506ecd19b6"
   }, {
     "url": "posts/2023年6月22日声笔更新.html",
-    "revision": "142c23dd7309cb23a533621ebf1459ed"
+    "revision": "7042d65b20fe16f7f9fb9179470b89ad"
   }, {
     "url": "posts/AddModeW.html",
-    "revision": "888ab7a69fb44594ba56bf1af29e0050"
+    "revision": "d51a3c5fa42ea2bbe138c58dfeca4c0f"
   }, {
     "url": "posts/blogpost20200808.html",
-    "revision": "ec7218efecfbcb5f9fbb88be7422cd1f"
+    "revision": "c84261f09d73264aa8c9009867547c33"
   }, {
     "url": "posts/cikuyh.html",
-    "revision": "1bda3c97ab36e4d1cd317a95940b004c"
+    "revision": "f41bd94e3b761977d698ba99be052f8e"
   }, {
     "url": "posts/disable-redirect.html",
-    "revision": "09c630df59c6b44a9938fd7a0d639508"
+    "revision": "ab77dbe907d80f861c389e3d7ba61c64"
   }, {
     "url": "posts/fmkmyh.html",
-    "revision": "cfbbbc760fbb93a6c1fa02c58103f10f"
+    "revision": "67993b663d912e90bedbbbf67388240a"
   }, {
     "url": "posts/git-tips.html",
-    "revision": "5234ffbc6a585c0b0853757bf9700dcc"
+    "revision": "006e4b1ff64631c3b0caa6004d053e36"
   }, {
     "url": "posts/HowToDebugLibrimeOnWindows.html",
-    "revision": "eea0eaf2d2ea144d6caef9796c61b5de"
+    "revision": "6e816fa5091d33311c824516fe6c7a66"
   }, {
     "url": "posts/hzbmsrfzs.html",
-    "revision": "e6cc54a2c9752223ef3af40cb741dfde"
+    "revision": "703a59c8bc69269afb4543446e603ade"
   }, {
     "url": "posts/hzsrcj.html",
-    "revision": "b0bbf90f5a0c1f16c510e9bd10651af4"
+    "revision": "84ebcc35db2e97479dd38b674b991f0b"
   }, {
     "url": "posts/index.html",
-    "revision": "34d029e6af73e5350f0ad8562093bb51"
+    "revision": "aeff4c3b21b8be20ddca7a82e3033fe1"
   }, {
     "url": "posts/jmkzmsyh.html",
-    "revision": "ae9e2efb97a8e409929c88d31142be3e"
+    "revision": "62acd1babaaa0fef06c5e9a697daa972"
   }, {
     "url": "posts/key-articles.html",
-    "revision": "a661d2a17d791a595966fdf023bfc517"
+    "revision": "4beedc69ab9654f26fe06dda28969b4f"
   }, {
     "url": "posts/main-imes.html",
-    "revision": "8ec3cc99f1e217947b9dadbc686d186f"
+    "revision": "5a82c259e7968331b5227eb501f67b20"
   }, {
     "url": "posts/pywtjj.html",
-    "revision": "c5e4fb83e435f8aa6aea71b268f25652"
+    "revision": "5bde826b38b6a18c7431702472302258"
   }, {
     "url": "posts/qzdzc.html",
-    "revision": "9353a5a77cc12847b17ecfea85473b0b"
+    "revision": "1ac48e6b155516919c7a8ce0b0678a90"
   }, {
     "url": "posts/ReleaseSbjm.html",
-    "revision": "ffda3a27ef8fde09a2d896d9679eac8e"
+    "revision": "b98cec8bfc2fb2dbf33d406fdcecb826"
   }, {
     "url": "posts/rime4sbxlm.html",
-    "revision": "35e8cc15d5899bfb2d7f311e04e86777"
+    "revision": "8e6309c6a38da087400beeae0f62a55f"
   }, {
     "url": "posts/Rime用户数据同步方法.html",
-    "revision": "b3bedb58bad920ade169e0a0b3b75e7b"
+    "revision": "28b1cba8299ec6f876568848982a3094"
   }, {
     "url": "posts/Rime的废词自动清理.html",
-    "revision": "8883efa20f44f407731d1ed7182bec13"
+    "revision": "f7ea69f705da93b4bdd60a9cf23e7d1b"
   }, {
     "url": "posts/sbdp.html",
-    "revision": "e04a3db56185306ca6a2d13d8a1e002b"
+    "revision": "801c1c3db403d3f9a29bc82a8f73bb50"
   }, {
     "url": "posts/sbjmzdsj.html",
-    "revision": "8b0f956c60bc94c9ed049dbaaaa2ac8a"
+    "revision": "7dcee83e645f66bcfa0404c361260ab6"
   }, {
     "url": "posts/sbspyh.html",
-    "revision": "5ce526a92ffd3daa960e91436ab49c9e"
+    "revision": "d7a95c2b78b806320c933b17e3581b5d"
   }, {
     "url": "posts/sbxlm9-0.html",
-    "revision": "218c01850265843e84bb28abb07e8276"
+    "revision": "1921d092d0e6ba08c55f9bb9cbdeb5c1"
   }, {
     "url": "posts/SbxlmRevamp.html",
-    "revision": "e7961933f56132bbc562bc26f05ffa0c"
+    "revision": "f79ff8abda030b6644a14296d24adf66"
   }, {
     "url": "posts/sbxlmxg.html",
-    "revision": "44f72c3898bf48d734fc9458c0b4f39c"
+    "revision": "b4b529f6dade48ca2b22d7321a6b0318"
   }, {
     "url": "posts/sbxlzj.html",
-    "revision": "a8e4bbee2df4a02fab2244995cf33c71"
+    "revision": "e1a481745c54531ab1acefa44f9b661b"
   }, {
     "url": "posts/sbxmtxxg.html",
-    "revision": "266d1703f83d9456a0d60ce4e497bb86"
+    "revision": "41288314217746a695df1a9c98247b7b"
   }, {
     "url": "posts/SentenceModes.html",
-    "revision": "108cd3585380321fd15fb83253fb6e44"
+    "revision": "cd1079866a48d572fa241ccbc3ff1bfd"
   }, {
     "url": "posts/shared-dict.html",
-    "revision": "de8ddb0474d61255abdfbeb35b0246a7"
+    "revision": "b729b2841a5c1aba59952b2d141edc9e"
   }, {
     "url": "posts/site-build.html",
-    "revision": "3a52aaeb6305d2107e274c99633268e0"
+    "revision": "bf2e46d52e1f71bd369609347b2b4ac4"
   }, {
     "url": "posts/spfs.html",
-    "revision": "bf47ccf41d9301373973687764f34a8f"
+    "revision": "ea264d49660239fbc39f748686a22749"
   }, {
     "url": "posts/srfgsm.html",
-    "revision": "1842798c6309eab80b215a07e7e8671a"
+    "revision": "d561f2f003b9f4a1efb168b035f6e429"
   }, {
     "url": "posts/update191108.html",
-    "revision": "04f935a3b56ea94a5b2917393f54c1f5"
+    "revision": "16edc15fc8908137904992adeff423c4"
   }, {
     "url": "posts/upgrade8-5.html",
-    "revision": "b028b017de4d7f40ec5d93d163751c8b"
+    "revision": "0202dcacdb9c7047caf00b4d8195b08f"
   }, {
     "url": "posts/weasel4sbxlm-0-14-3-0.html",
-    "revision": "e5969ba1681123c127a2361d16aaac60"
+    "revision": "2f90471258b20c9afedf80e72bf04fe6"
   }, {
     "url": "posts/win32or64.html",
-    "revision": "b23e55921e659e7f728ddc28fe3fd4cf"
+    "revision": "0eb751c44acfdad598ba849fb48edb1b"
   }, {
     "url": "posts/xlhyjbs.html",
-    "revision": "ae5137c7f7b35edf5ded84e5f35f6df5"
+    "revision": "386c93d430451009355491f0b1acd17b"
   }, {
     "url": "posts/个体词汇与全体词汇关系猜想.html",
-    "revision": "3bc7ef2dcbc6be5bc8e4e7a43d928aff"
+    "revision": "9346dd5a926b404c5fe125daca7f4641"
   }, {
     "url": "posts/中文盲打分级.html",
-    "revision": "efe211753f5916b89b7e34fd93e457f7"
+    "revision": "b806c13b5d9538b7399cad552b6eef8d"
   }, {
     "url": "posts/中文输入模式.html",
-    "revision": "0d73f5cb3a785ae869c94f46f89cc17f"
+    "revision": "5642cfd4015d44f78e06381462c18790"
   }, {
     "url": "posts/几个输入方案单字前1500数据对比.html",
-    "revision": "680d2f1a8db68243996699d9d249e57e"
+    "revision": "1034e58dfe510ef8b7e9c6b5b80214d5"
   }, {
     "url": "posts/声笔2023年8月18日更新纪要.html",
-    "revision": "37c6d919f707d1dbf7e0c6ac83bfedf9"
+    "revision": "6413de526d6735c567576a25f42f8370"
   }, {
     "url": "posts/声笔SQL脚本整理.html",
-    "revision": "a8b1ac3b4f416cbc37bc7da0c25917e3"
+    "revision": "397a4bc29e81a47b326993e17cd41c8d"
   }, {
     "url": "posts/声笔码引起的反响摘录.html",
-    "revision": "5cc3c4efe19eec189139b11d2e26abcb"
+    "revision": "bab32bf320259b24fe5388698720bb62"
   }, {
     "url": "posts/声笔输入法9x的安装与配置.html",
-    "revision": "c07ff881cc79479b9f8a39416e3c10ec"
+    "revision": "247d1f1bdaa582c43b113e3585e61da1"
   }, {
     "url": "posts/声笔飞系部首解释.html",
-    "revision": "0baec91e8716871bbb5be355e48b22b4"
+    "revision": "c6cdb82da67dd11b26ee6313700d0197"
   }, {
     "url": "posts/声笔飞讯的个性化定制.html",
-    "revision": "1952d1d896540667a35ad3ccf6bda8f3"
+    "revision": "30668814c42a0c287b4a951eb60be7ab"
   }, {
     "url": "posts/声笔飞讯竞速怎么设置好.html",
-    "revision": "c3103e96908b717e055a0c14178f7afb"
+    "revision": "31ac94f7d70eb86b79e3854f1ef4637f"
   }, {
     "url": "posts/如何优化声笔输入法的提示效果.html",
-    "revision": "04aa818601c50ad43afb0fdcb1792cc5"
+    "revision": "2ea2f5f463f3b5b9ea75fbf8ee8ba14c"
   }, {
     "url": "posts/如何在Deepin上安装声笔输入法.html",
-    "revision": "78242b5a4d523b2870ed7721c381a75d"
+    "revision": "801227eda36c55c52e4cb732918e4759"
   }, {
     "url": "posts/如何根除流氓输入法.html",
-    "revision": "a15e729fc7bbda0440a932f47e1d55a4"
+    "revision": "6acc0760672221c588db17d24e8e2512"
   }, {
     "url": "posts/如何用好简拼.html",
-    "revision": "54292a2108d77ea840b8ddbe3593af94"
+    "revision": "a6bd54fae6822bf8f60eb0798e71070f"
   }, {
     "url": "posts/小狼毫的可视化配置工具.html",
-    "revision": "f9a66a68d84b42170005d6d9c017cd2b"
+    "revision": "a39c3f7a3da81d88d0c88805336178c5"
   }, {
     "url": "posts/拼音输入宝典.html",
-    "revision": "c925f2add87ac5a675cb1a0581d973c4"
+    "revision": "0b20a39f9ac6b242b7c47668ea4ae5f1"
   }, {
     "url": "posts/编码中频率的作用.html",
-    "revision": "c6908627122874ca5b6313eea613ffad"
+    "revision": "b1705859f7daff58b67f1b750832780d"
   }, {
     "url": "posts/解密打字速度.html",
-    "revision": "6afb9c1457e40bd607eb5ede0d03a16a"
+    "revision": "a7689111d54920445ecc958aa91c0348"
   }, {
     "url": "posts/输入对比之一.html",
-    "revision": "3800162d131c8ea579aae35cc0933318"
+    "revision": "5203916474193801ce6abdc9a3cef2a9"
   }, {
     "url": "posts/输入法词库转换工具.html",
-    "revision": "b4831530330cacef84ea476d45876885"
+    "revision": "5cad8ebcab196dd128dcbf73572763f1"
   }, {
     "url": "public/README.html",
-    "revision": "b188ea0a87894eaae96001dfde645a2e"
+    "revision": "c286568008c0b3a25497ed623d1075cf"
   }, {
     "url": "pwa-192x192.png",
     "revision": "ff36b02742827c01308f72e14a8369aa"
@@ -3865,82 +3865,82 @@ define(['./workbox-b6f36ad0'], (function (workbox) { 'use strict';
     "revision": "1872c500de691dce40960bb85481de07"
   }, {
     "url": "sbf/index.html",
-    "revision": "de649111a961b8f1ad302fd25ccded3d"
+    "revision": "afdad5ec059c4824b61b2c3683b02e51"
   }, {
     "url": "sbfd/index.html",
-    "revision": "a26c1e8e5ea809b8c8816b8d372927ab"
+    "revision": "7d10ccc390af02955e5b1274253bb5ba"
   }, {
     "url": "sbfj/index.html",
-    "revision": "ca2c306401dc5e91f5a830a8beb66e63"
+    "revision": "8a7377bf0aa2361b585989195d1cf885"
   }, {
     "url": "sbfm/index.html",
-    "revision": "d5e0eec088dfc63248635601dd4593b2"
+    "revision": "d76f5228bfb853f94cbf895cd0ad8f10"
   }, {
     "url": "sbft/index.html",
-    "revision": "6f9e426b236d27edff8573df62d14014"
+    "revision": "6ea1c4cdcfc6d5004d8e911f7af6f717"
   }, {
     "url": "sbfx/index.html",
-    "revision": "b65c0a0c507cbe9f091af2a04eb52be4"
+    "revision": "bcc39fdfe34eca7609c45ed0bfca775e"
   }, {
     "url": "sbfy/index.html",
-    "revision": "7528fe42190f89e87d2263bdd28c8705"
+    "revision": "f936318a60d4dd61ed870e7a4802c521"
   }, {
     "url": "sbh/index.html",
-    "revision": "2b9e79afdbb14e85d308aded32c94760"
+    "revision": "0998f4330c093c9cd7aad532c9ec2e76"
   }, {
     "url": "sbhz/index.html",
-    "revision": "a95961b982a0ee765c8c69aec0d3f837"
+    "revision": "3d5a7c15fa571105840913dacb0fd976"
   }, {
     "url": "sbj/index.html",
-    "revision": "f812ee3727586f4f20cf9ce9ec47d46c"
+    "revision": "f8185ad747434a2d69186ab18e97bf39"
   }, {
     "url": "sbjc/index.html",
-    "revision": "0875f9d0cc7b0afe0bfe37fa4d13a898"
+    "revision": "fbfb0e92eff6f0cbe97bf7038ecd9aab"
   }, {
     "url": "sbjm/index.html",
-    "revision": "d9929c43c3facbd87fa8af368e6b5ae4"
+    "revision": "cf5cc7ac2d046c03f6df2f6e562a2ff5"
   }, {
     "url": "sbjp/index.html",
-    "revision": "bcfe6648dda986b26dd60c5af2d3dbff"
+    "revision": "3cd117f5d33836b5f6e74e3ba9e3611a"
   }, {
     "url": "sbmm/index.html",
-    "revision": "72198db21658a0d70e5bf00433515c35"
+    "revision": "f3dc9ef4f38ac2d58d425284688df1eb"
   }, {
     "url": "sbpy/index.html",
-    "revision": "dfb79f3436bd58a1193425efecdb886d"
+    "revision": "db62ba8961731aec6b700cde6a27ca41"
   }, {
     "url": "sbs/index.html",
-    "revision": "15d9e99be8ccec30ed0741b7f876857b"
+    "revision": "4f74ccfc002b5691a387fd896fdff629"
   }, {
     "url": "sbsp/index.html",
-    "revision": "4156b9a632d00efdd9a0f174b3142d3d"
+    "revision": "cd2b2dbf4c23945303e7652b08a623fb"
   }, {
     "url": "sbtf/index.html",
-    "revision": "aad170f432c459a114e159a8ffc307c9"
+    "revision": "a416df5ef0b721fffde2eab77fd67408"
   }, {
     "url": "sbx/index.html",
-    "revision": "a6b872d04d2fe8c4fcb2a8b96350240e"
+    "revision": "077b08798e5084d2f6a0ccb6eb19ebf6"
   }, {
     "url": "sbxh/index.html",
-    "revision": "485f1de762bab9b64dcc73a9904ac9ee"
+    "revision": "f75472014705a28e7f1ef9f68bee429a"
   }, {
     "url": "sbxm/index.html",
-    "revision": "e862385fb81db13186e3c69f958ad4c1"
+    "revision": "ecfe7d6d00f7fecafc6e50456c62947c"
   }, {
     "url": "sbyp/index.html",
-    "revision": "29895134d6c3d7f128f40908c2d166da"
+    "revision": "3c40335575ce96ee9e9e342852a00e65"
   }, {
     "url": "sbzr/index.html",
-    "revision": "f8b091035749a5556645a854201ea0e5"
+    "revision": "2c59441fce413eca8913435bccabc70a"
   }, {
     "url": "sbzz/index.html",
-    "revision": "7ebf2763ed9f4e0f7a9c232445874b47"
+    "revision": "8f41cf1140220701dca340997c70bbe5"
   }, {
     "url": "vp-icons.css",
     "revision": "b48bd2583e99520b89808afc6043b6bb"
   }, {
     "url": "vzpz/index.html",
-    "revision": "d02cf34d07f4b6c9e267b06d0ecf4c93"
+    "revision": "b1bc789bc72dffcf5e62089efac7a3d7"
   }, {
     "url": "logo.svg",
     "revision": "334600e067de0ba7d03f1aa03c0050a4"
